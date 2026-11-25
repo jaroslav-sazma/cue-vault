@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bsdNames</key>
+	<array>
+		<string>disk8</string>
+		<string>disk8s1</string>
+		<string>disk9</string>
+		<string>disk9s1</string>
+	</array>
+	<key>imagePath</key>
+	<string>/Users/user/Library/Application Support/Cue Vault/Session/session.asif</string>
+	<key>ownerUID</key>
+	<integer>501</integer>
+</dict>
+</plist>

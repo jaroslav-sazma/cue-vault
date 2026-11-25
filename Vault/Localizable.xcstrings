@@ -1,0 +1,3485 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@\n\nCue Vault does not quit while the vault cannot be saved, so that nothing in it is lost. Fix what is described above, then quit again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@\n\nCue Vault se neukončí, dokud trezor nejde uložit, aby se z něj nic neztratilo. Napravte, co je popsané výše, a aplikaci ukončete znovu."
+          }
+        }
+      }
+    },
+    "%@\n\nNothing is lost by quitting: your changes are saved. Cue Vault quits now and leaves that disk as it is, read-only; its next start removes it." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@\n\nUkončením se nic neztratí: změny jsou uložené. Cue Vault se teď ukončí a disk nechá, jak je, jen pro čtení; při příštím spuštění ho odstraní."
+          }
+        }
+      }
+    },
+    "%@ Not Now leaves it unlocked and writable, to save or discard later.\n\n%@" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ „Teď ne“ ho nechá odemčený a zapisovatelný, abyste ho mohli uložit nebo zahodit později.\n\n%2$@"
+          }
+        }
+      }
+    },
+    "%@ Nothing was written yet.\n\n%@" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Zatím se nic nezapsalo.\n\n%@"
+          }
+        }
+      }
+    },
+    "%@ This file holds the same vault, perhaps in another version — a conflict copy, one from Cue Vault's Unsaved folder or a copy you made." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Tento soubor obsahuje stejný trezor, možná v jiné verzi — konfliktní kopii, kopii ze složky Unsaved aplikace Cue Vault nebo kopii, kterou jste si udělali."
+          }
+        }
+      }
+    },
+    "%@ This file is on the vault's own disk, where a vault file cannot stay." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Tento soubor je na vlastním disku trezoru, kde soubor trezoru zůstat nemůže."
+          }
+        }
+      }
+    },
+    "%@ could not be created" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ nejde vytvořit"
+          }
+        }
+      }
+    },
+    "%@ could not be read." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ nejde přečíst."
+          }
+        }
+      }
+    },
+    "%@ did not end when asked while %@. Your vault stays as it is. Stop Waiting ends %@ at once; nothing is lost." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nástroj %1$@ se %2$@ na požádání neukončil. Trezor zůstává, jak je. „Přestat čekat“ ukončí %3$@ okamžitě; nic se neztratí."
+          }
+        }
+      }
+    },
+    "%@ has a file from the vault open." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aplikace %@ má otevřený soubor z trezoru."
+          }
+        }
+      }
+    },
+    "%@ has not answered for %lld seconds while %@. Your vault stays as it is. Stop Waiting ends %@; nothing is lost." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nástroj %1$@ %3$@ neodpovídá už %#@seconds@. Trezor zůstává, jak je. „Přestat čekat“ ukončí %4$@; nic se neztratí."
+          },
+          "substitutions" : {
+            "seconds" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg sekundu"
+                    }
+                  },
+                  "few" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg sekundy"
+                    }
+                  },
+                  "many" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg sekund"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg sekund"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ has not answered for %#@seconds@ while %3$@. Your vault stays as it is. Stop Waiting ends %4$@; nothing is lost."
+          },
+          "substitutions" : {
+            "seconds" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg second"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg seconds"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%@ is not a folder." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ není složka."
+          }
+        }
+      }
+    },
+    "%@ is not available right now." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ teď není k dispozici."
+          }
+        }
+      }
+    },
+    "%@ must be a folder of yours that only you can open (0700)." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ musí být vaše složka, kterou můžete otevřít jen vy (0700)."
+          }
+        }
+      }
+    },
+    "%@ was stopped before it answered." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nástroj %@ byl ukončen dřív, než odpověděl."
+          }
+        }
+      }
+    },
+    "1. Download the vault file from drive.google.com — from the trash or the version history if need be — or take a copy you keep elsewhere.\n2. Download the script from https://github.com/jaroslav-sazma/cue-launcher/blob/main/scripts/cuevault.py, and cuevault-requirements.txt from the same folder.\n3. Follow \"Recovering the vault without the apps\" at https://github.com/jaroslav-sazma/cue-vault#recovering-the-vault-without-the-apps: install Python 3.9 or newer and the pinned dependency, run cuevault.py extract with the vault file and your master password, and unpack the tar file it writes." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Stáhněte soubor trezoru z drive.google.com — v případě potřeby z koše nebo z historie verzí — nebo vezměte kopii, kterou máte jinde.\n2. Stáhněte skript z https://github.com/jaroslav-sazma/cue-launcher/blob/main/scripts/cuevault.py a ze stejné složky soubor cuevault-requirements.txt.\n3. Postupujte podle části „Recovering the vault without the apps“ na https://github.com/jaroslav-sazma/cue-vault#recovering-the-vault-without-the-apps: nainstalujte Python 3.9 nebo novější a uvedenou závislost, spusťte cuevault.py extract se souborem trezoru a heslem trezoru a rozbalte soubor tar, který vytvoří."
+          }
+        }
+      }
+    },
+    "A file changed while it was read." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor se během čtení změnil."
+          }
+        }
+      }
+    },
+    "A file could not be created" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor nejde vytvořit"
+          }
+        }
+      }
+    },
+    "A file could not be opened" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor nejde otevřít"
+          }
+        }
+      }
+    },
+    "A file could not be read" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor nejde přečíst"
+          }
+        }
+      }
+    },
+    "A file could not be written" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor nejde zapsat"
+          }
+        }
+      }
+    },
+    "A file ended early while it was read." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor během čtení předčasně skončil."
+          }
+        }
+      }
+    },
+    "A file from the vault is open." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor z trezoru je otevřený."
+          }
+        }
+      }
+    },
+    "A file in the vault could not be read." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor v trezoru nejde přečíst."
+          }
+        }
+      }
+    },
+    "A file of that name is already there." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor s tímto názvem už tam je."
+          }
+        }
+      }
+    },
+    "A folder could not be created" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Složku nejde vytvořit"
+          }
+        }
+      }
+    },
+    "A folder could not be opened" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Složku nejde otevřít"
+          }
+        }
+      }
+    },
+    "A folder could not be read" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Složku nejde přečíst"
+          }
+        }
+      }
+    },
+    "A modification time could not be set" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Čas změny nejde nastavit"
+          }
+        }
+      }
+    },
+    "A session of the vault from an earlier run is still attached. Restart Cue Vault to save or discard it." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Relace trezoru z dřívějšího běhu je stále připojená. Spusťte Cue Vault znovu, abyste ji uložili nebo zahodili."
+          }
+        }
+      }
+    },
+    "A vault file cannot be kept on the vault's own disk or in the folder that disk opens in. Choose a place elsewhere." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru nemůže být na vlastním disku trezoru ani ve složce, ve které se ten disk otevírá. Vyberte jiné místo."
+          }
+        }
+      }
+    },
+    "A vault keeps certificates and other sensitive files in one encrypted file, best in your Google Drive. Unlocked with Touch ID or this Mac's password, it opens in Finder as a disk: an encrypted disk image on this Mac, so nothing of it is ever stored unencrypted." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor uchovává certifikáty a další citlivé soubory v jednom šifrovaném souboru, nejlépe na vašem Disku Google. Po odemčení pomocí Touch ID nebo hesla tohoto Macu se otevře ve Finderu jako disk: šifrovaný obraz disku na tomto Macu, takže se z něj nikdy nic neuloží nešifrovaně."
+          }
+        }
+      }
+    },
+    "About Cue Vault" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O aplikaci Cue Vault"
+          }
+        }
+      }
+    },
+    "After a save that failed, its disk could not be made writable again. Lock the vault to retry." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Po neúspěšném uložení nešlo jeho disk znovu zpřístupnit pro zápis. Zkuste trezor zamknout znovu."
+          }
+        }
+      }
+    },
+    "An item could not be read" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Položku nejde přečíst"
+          }
+        }
+      }
+    },
+    "At least %lld characters." : {
+      "localizations" : {
+        "cs" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Aspoň %lld znak."
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Aspoň %lld znaky."
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Aspoň %lld znaků."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Aspoň %lld znaků."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "At least %lld character."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "At least %lld characters."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zrušit"
+          }
+        }
+      }
+    },
+    "Cancelled." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zrušeno."
+          }
+        }
+      }
+    },
+    "Change Location…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Změnit umístění…"
+          }
+        }
+      }
+    },
+    "Change Master Password" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Změnit heslo trezoru"
+          }
+        }
+      }
+    },
+    "Change Password" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Změnit heslo"
+          }
+        }
+      }
+    },
+    "Change Password…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Změnit heslo…"
+          }
+        }
+      }
+    },
+    "Changes not discarded" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Změny nebyly zahozeny"
+          }
+        }
+      }
+    },
+    "Checking the password…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ověřuji heslo…"
+          }
+        }
+      }
+    },
+    "Choose" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vybrat"
+          }
+        }
+      }
+    },
+    "Choose the folder for the vault file, best one that Google Drive syncs." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vyberte složku pro soubor trezoru, nejlépe takovou, kterou synchronizuje Disk Google."
+          }
+        }
+      }
+    },
+    "Choose the vault file to open." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vyberte soubor trezoru, který chcete otevřít."
+          }
+        }
+      }
+    },
+    "Choose the vault file to use from now on." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vyberte soubor trezoru, který se má odteď používat."
+          }
+        }
+      }
+    },
+    "Choose…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vybrat…"
+          }
+        }
+      }
+    },
+    "Close Without Saving" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zavřít bez uložení"
+          }
+        }
+      }
+    },
+    "Close Without Saving…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zavřít bez uložení…"
+          }
+        }
+      }
+    },
+    "Close the file, then lock again, or lock anyway: Lock Anyway closes the vault's files for %@, and changes not saved in %@ are lost." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zavřete soubor a zamkněte znovu, nebo zamkněte přesto: „Přesto zamknout“ zavře soubory trezoru v aplikaci %1$@ a změny, které v ní nejsou uložené, se ztratí."
+          }
+        }
+      }
+    },
+    "Close the file, then lock again, or lock anyway: Lock Anyway closes the vault's files for that app, and changes not saved in it are lost." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zavřete soubor a zamkněte znovu, nebo zamkněte přesto: „Přesto zamknout“ zavře soubory trezoru v té aplikaci a změny, které v ní nejsou uložené, se ztratí."
+          }
+        }
+      }
+    },
+    "Close the vault without saving?" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zavřít trezor bez uložení?"
+          }
+        }
+      }
+    },
+    "Continue" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokračovat"
+          }
+        }
+      }
+    },
+    "Copyright © 2026 Jaroslav Sazma. Free software under GPL-3.0-or-later, with the additional terms in the license notice." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copyright © 2026 Jaroslav Sazma. Svobodný software pod licencí GPL-3.0-or-later s dodatečnými podmínkami uvedenými v licenčním upozornění."
+          }
+        }
+      }
+    },
+    "Create Vault" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vytvořit trezor"
+          }
+        }
+      }
+    },
+    "Cue Vault Recovery Sheet" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Záchranný list Cue Vault"
+          }
+        }
+      }
+    },
+    "Cue Vault cannot save into this folder. Choose another one." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do této složky Cue Vault ukládat nemůže. Vyberte jinou."
+          }
+        }
+      }
+    },
+    "Cue Vault cannot save into this folder. In Google Drive, choose My Drive or one of your own folders in it." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do této složky Cue Vault ukládat nemůže. Na Disku Google vyberte Můj disk nebo některou ze svých složek v něm."
+          }
+        }
+      }
+    },
+    "Cue Vault stops using this vault and removes its key from this Mac. Nothing else is deleted. Should the file turn up again, open it with Open Existing Vault… in the Cue Vault window." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cue Vault tento trezor přestane používat a odstraní jeho klíč z tohoto Macu. Nic jiného se nesmaže. Pokud se soubor znovu objeví, otevřete ho volbou Otevřít existující trezor… v okně Cue Vault."
+          }
+        }
+      }
+    },
+    "Cue Vault stops using “%@” and removes its key from this Mac. The file itself is kept where it is; open it again with Open Existing Vault… in the Cue Vault window." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cue Vault přestane používat „%@“ a odstraní jeho klíč z tohoto Macu. Samotný soubor zůstane, kde je; znovu ho otevřete volbou „Otevřít existující trezor…“ v okně Cue Vault."
+          }
+        }
+      }
+    },
+    "Cue Vault then uses this file as your vault and asks for its master password." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cue Vault pak tento soubor použije jako váš trezor a zeptá se na jeho heslo."
+          }
+        }
+      }
+    },
+    "Cue Vault was not closed properly" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cue Vault nebyl správně ukončen"
+          }
+        }
+      }
+    },
+    "Cue Vault was not closed properly, and the vault is still unlocked from the last session. Enter the master password of “%@” to save and lock it." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cue Vault nebyl správně ukončen a trezor je stále odemčený z minulé relace. Zadejte heslo trezoru „%@“, abyste ho uložili a zamkli."
+          }
+        }
+      }
+    },
+    "Cue Vault — Recovery Sheet" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cue Vault — Záchranný list"
+          }
+        }
+      }
+    },
+    "Current Password" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Současné heslo"
+          }
+        }
+      }
+    },
+    "Discard Changes" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zahodit změny"
+          }
+        }
+      }
+    },
+    "Discard Changes…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zahodit změny…"
+          }
+        }
+      }
+    },
+    "Discard the last session's changes?" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zahodit změny z minulé relace?"
+          }
+        }
+      }
+    },
+    "Dismiss" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zavřít"
+          }
+        }
+      }
+    },
+    "Don't Quit" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neukončovat"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hotovo"
+          }
+        }
+      }
+    },
+    "Enter the master password of “%@” to open it as your vault." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zadejte heslo trezoru „%@“, abyste ho otevřeli jako svůj trezor."
+          }
+        }
+      }
+    },
+    "Enter the master password of “%@” to use it as your vault's file." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zadejte heslo trezoru „%@“, abyste ho používali jako soubor svého trezoru."
+          }
+        }
+      }
+    },
+    "Enter the master password of “%@”. Debug builds ask for it at every unlock." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zadejte heslo trezoru „%@“. Ladicí verze se na něj ptají při každém odemčení."
+          }
+        }
+      }
+    },
+    "Everything is saved. Lock the vault again to finish." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vše je uložené. Pro dokončení trezor zamkněte znovu."
+          }
+        }
+      }
+    },
+    "File Name" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Název souboru"
+          }
+        }
+      }
+    },
+    "Files from the vault are open" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubory z trezoru jsou otevřené"
+          }
+        }
+      }
+    },
+    "Find your vault file." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Najděte soubor svého trezoru."
+          }
+        }
+      }
+    },
+    "Folder" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Složka"
+          }
+        }
+      }
+    },
+    "Forget" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapomenout"
+          }
+        }
+      }
+    },
+    "Forget This Vault…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapomenout tento trezor…"
+          }
+        }
+      }
+    },
+    "Forget Vault" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapomenout trezor"
+          }
+        }
+      }
+    },
+    "Forget this vault?" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapomenout tento trezor?"
+          }
+        }
+      }
+    },
+    "Gives the vault a new key; your other devices ask for the new password." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor dostane nový klíč; vaše další zařízení se zeptají na nové heslo."
+          }
+        }
+      }
+    },
+    "Google Drive's folder is not available" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Složka Disku Google není dostupná"
+          }
+        }
+      }
+    },
+    "Google Drive's folder is not available. Is Google Drive running?" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Složka Disku Google není dostupná. Běží Disk Google?"
+          }
+        }
+      }
+    },
+    "If you moved or renamed it, locate it. If it was deleted, restore it from the trash." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokud jste ho přesunuli nebo přejmenovali, najděte ho. Pokud byl smazán, obnovte ho z koše."
+          }
+        }
+      }
+    },
+    "Is Google Drive running? “%@” is kept in Google Drive, and its folder on this Mac is missing or empty, as happens while Google Drive for desktop is not running or is signed out. Start it and sign in, and Cue Vault finds the vault again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Běží Disk Google? „%@“ je uložený na Disku Google a jeho složka na tomto Macu chybí nebo je prázdná, jak se stává, když Disk Google pro počítač neběží nebo je odhlášený. Spusťte ho a přihlaste se; Cue Vault pak trezor zase najde."
+          }
+        }
+      }
+    },
+    "It could not be locked." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nepodařilo se ho zamknout."
+          }
+        }
+      }
+    },
+    "It holds a file that is too large." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obsahuje příliš velký soubor."
+          }
+        }
+      }
+    },
+    "It holds a link or an unsupported item." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obsahuje odkaz nebo nepodporovanou položku."
+          }
+        }
+      }
+    },
+    "It holds a name that is too long." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obsahuje příliš dlouhý název."
+          }
+        }
+      }
+    },
+    "It holds a name the vault cannot keep." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obsahuje název, který trezor nedokáže uložit."
+          }
+        }
+      }
+    },
+    "It holds an item it cannot keep, a name starting with “._”." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obsahuje položku, kterou nedokáže uložit: název začínající „._“."
+          }
+        }
+      }
+    },
+    "It was at %@. If you moved or renamed it, locate it. If it was deleted, restore it from the trash or the version history in Google Drive." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Byl uložený v %@. Pokud jste ho přesunuli nebo přejmenovali, najděte ho. Pokud byl smazán, obnovte ho z koše nebo z historie verzí na Disku Google."
+          }
+        }
+      }
+    },
+    "It was at %@. If you moved or renamed it, locate it. If it was deleted, restore it from the trash." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Byl uložený v %@. Pokud jste ho přesunuli nebo přejmenovali, najděte ho. Pokud byl smazán, obnovte ho z koše."
+          }
+        }
+      }
+    },
+    "Its disk could not be confirmed as the vault's own." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeho disk nešlo ověřit jako vlastní disk trezoru."
+          }
+        }
+      }
+    },
+    "Its disk could not be removed." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeho disk nešlo odstranit."
+          }
+        }
+      }
+    },
+    "Its disk image cannot be attached again, so the changes made since you unlocked the vault cannot be written into the vault file and are lost. Cue Vault deletes that image and forgets its key; the vault file keeps the version from before. If the disk may still come back, Cancel keeps the vault unlocked, and Lock tries again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeho obraz disku nejde znovu připojit, takže změny od odemčení trezoru nejde zapsat do souboru trezoru a ztratí se. Cue Vault ten obraz smaže a zapomene jeho klíč; soubor trezoru si ponechá předchozí verzi. Pokud se disk ještě může vrátit, „Zrušit“ nechá trezor odemčený a „Zamknout“ to zkusí znovu."
+          }
+        }
+      }
+    },
+    "Its disk image could not be attached again, so its changes cannot be written into the vault file.\n\n%@\n\nQuit Without Saving closes the vault without them: the changes made since you unlocked it are lost, Cue Vault deletes the image, and the vault file keeps the version from before. Then Cue Vault quits." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeho obraz disku nešlo znovu připojit, takže jeho změny nejde zapsat do souboru trezoru.\n\n%@\n\n„Ukončit bez uložení“ zavře trezor bez nich: změny od jeho odemčení se ztratí, Cue Vault obraz smaže a soubor trezoru si ponechá předchozí verzi. Potom se Cue Vault ukončí."
+          }
+        }
+      }
+    },
+    "Its disk image could not be attached again, so nothing was written: your changes stay in it, and Lock tries again. Should it never come back, Close Without Saving… ends the session without them." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeho obraz disku nešlo znovu připojit, takže se nic nezapsalo: změny v něm zůstávají a „Zamknout“ to zkusí znovu. Pokud se už nevrátí, „Zavřít bez uložení…“ ukončí relaci bez nich."
+          }
+        }
+      }
+    },
+    "Its disk image could not be attached again, so nothing was written; your changes stay in it, and Cue Vault keeps its key. Lock the vault again to retry. Should the disk never come back, Close Without Saving… in the Cue Vault window ends the session." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeho obraz disku nešlo znovu připojit, takže se nic nezapsalo; změny v něm zůstávají a Cue Vault si ponechává jeho klíč. Zkuste trezor zamknout znovu. Pokud se disk už nevrátí, ukončí relaci „Zavřít bez uložení…“ v okně Cue Vault."
+          }
+        }
+      }
+    },
+    "Its disk image could not be deleted." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeho obraz disku nešlo smazat."
+          }
+        }
+      }
+    },
+    "Its disk is not available right now." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeho disk teď není k dispozici."
+          }
+        }
+      }
+    },
+    "Its session record could not be written, so the disk was removed again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Záznam jeho relace nešlo zapsat, a proto byl disk znovu odstraněn."
+          }
+        }
+      }
+    },
+    "Keep Unlocked" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nechat odemčený"
+          }
+        }
+      }
+    },
+    "Keep the master password in a password manager and on paper. Without it nobody can open the vault, not even Cue Vault." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heslo trezoru si uložte do správce hesel a na papír. Bez něj trezor nikdo neotevře, ani Cue Vault."
+          }
+        }
+      }
+    },
+    "Keeps certificates and other sensitive files in one encrypted vault file, best in your Google Drive, and opens it on this Mac as an encrypted disk image, so nothing of it is ever stored unencrypted. It collects nothing and connects to nothing; Google Drive's own app syncs the file." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uchovává certifikáty a další citlivé soubory v jednom šifrovaném souboru trezoru, nejlépe na vašem Disku Google, a na tomto Macu ho otevírá jako šifrovaný obraz disku, takže se z něj nikdy nic neuloží nešifrovaně. Nic nesbírá a k ničemu se nepřipojuje; soubor synchronizuje vlastní aplikace Disku Google."
+          }
+        }
+      }
+    },
+    "Kept in" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Umístění"
+          }
+        }
+      }
+    },
+    "Last Written" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naposledy uloženo"
+          }
+        }
+      }
+    },
+    "Last session's changes lost" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Změny z minulé relace se ztratily"
+          }
+        }
+      }
+    },
+    "License Notice" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Licenční upozornění"
+          }
+        }
+      }
+    },
+    "Locate Vault…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Najít trezor…"
+          }
+        }
+      }
+    },
+    "Lock" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamknout"
+          }
+        }
+      }
+    },
+    "Lock Anyway" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přesto zamknout"
+          }
+        }
+      }
+    },
+    "Lock Anyway and Quit" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přesto zamknout a ukončit"
+          }
+        }
+      }
+    },
+    "Lock Anyway and Quit closes the vault's files for %@, and changes not saved in %@ are lost. Then Cue Vault quits." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„Přesto zamknout a ukončit“ zavře soubory trezoru v aplikaci %1$@ a změny, které v ní nejsou uložené, se ztratí. Potom se Cue Vault ukončí."
+          }
+        }
+      }
+    },
+    "Lock Anyway and Quit closes the vault's files for that app, and changes not saved in it are lost. Then Cue Vault quits." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„Přesto zamknout a ukončit“ zavře soubory trezoru v té aplikaci a změny, které v ní nejsou uložené, se ztratí. Potom se Cue Vault ukončí."
+          }
+        }
+      }
+    },
+    "Lock Even When Files Are Open" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamknout i s otevřenými soubory"
+          }
+        }
+      }
+    },
+    "Lock Vault" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamknout trezor"
+          }
+        }
+      }
+    },
+    "Lock the vault first." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nejdřív zamkněte trezor."
+          }
+        }
+      }
+    },
+    "Locked" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamčený"
+          }
+        }
+      }
+    },
+    "Locking…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamykám…"
+          }
+        }
+      }
+    },
+    "Master Password" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heslo trezoru"
+          }
+        }
+      }
+    },
+    "Master password" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heslo trezoru"
+          }
+        }
+      }
+    },
+    "New Password" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nové heslo"
+          }
+        }
+      }
+    },
+    "New Vault" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nový trezor"
+          }
+        }
+      }
+    },
+    "New Vault…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nový trezor…"
+          }
+        }
+      }
+    },
+    "No Vault Yet" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zatím žádný trezor"
+          }
+        }
+      }
+    },
+    "No vault is set up." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor není nastavený."
+          }
+        }
+      }
+    },
+    "No vault is set up. Create one or open an existing one in the Cue Vault window." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor není nastavený. Vytvořte nový nebo otevřete existující v okně Cue Vault."
+          }
+        }
+      }
+    },
+    "Not Now" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teď ne"
+          }
+        }
+      }
+    },
+    "Not affiliated with, endorsed by, or sponsored by Google. Google Drive is a trademark of Google LLC." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nezávislý projekt — není spojen s Googlem, podporován ani sponzorován. Google Drive je ochranná známka Google LLC."
+          }
+        }
+      }
+    },
+    "Not found" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nenalezen"
+          }
+        }
+      }
+    },
+    "Not set up" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nenastavený"
+          }
+        }
+      }
+    },
+    "Nothing was written yet, and its content is still on its disk. Lock the vault again to retry." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zatím se nic nezapsalo a jeho obsah je stále na jeho disku. Zkuste trezor zamknout znovu."
+          }
+        }
+      }
+    },
+    "Nothing was written. Close the file, then lock the vault again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nic se nezapsalo. Zavřete soubor a pak trezor zamkněte znovu."
+          }
+        }
+      }
+    },
+    "Older versions of the file in Google Drive's version history keep opening with the old password." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starší verze souboru v historii verzí Disku Google se dál otevírají starým heslem."
+          }
+        }
+      }
+    },
+    "Only a vault left unlocked by an earlier run can be discarded." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zahodit lze jen trezor, který zůstal odemčený z dřívějšího běhu."
+          }
+        }
+      }
+    },
+    "Open" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otevřít"
+          }
+        }
+      }
+    },
+    "Open Existing Vault…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otevřít existující trezor…"
+          }
+        }
+      }
+    },
+    "Open Vault" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otevřít trezor"
+          }
+        }
+      }
+    },
+    "Open Vault…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otevřít trezor…"
+          }
+        }
+      }
+    },
+    "Open in Finder After Unlocking" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Po odemčení otevřít ve Finderu"
+          }
+        }
+      }
+    },
+    "Open “%@” as your vault?" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otevřít „%@“ jako váš trezor?"
+          }
+        }
+      }
+    },
+    "Opens a Finder window on your home folder as soon as the vault is unlocked, with the link to the Vault disk selected. Show in Finder does so any time." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hned po odemčení otevře okno Finderu s vaší domovskou složkou a vybraným odkazem na disk Trezor. „Zobrazit ve Finderu“ to udělá kdykoli."
+          }
+        }
+      }
+    },
+    "Password" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heslo"
+          }
+        }
+      }
+    },
+    "Printed" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vytištěno"
+          }
+        }
+      }
+    },
+    "Print…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tisknout…"
+          }
+        }
+      }
+    },
+    "Quit" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ukončit"
+          }
+        }
+      }
+    },
+    "Quit Without Saving" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ukončit bez uložení"
+          }
+        }
+      }
+    },
+    "Recovery Sheet…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Záchranný list…"
+          }
+        }
+      }
+    },
+    "Recovery sheet" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Záchranný list"
+          }
+        }
+      }
+    },
+    "Remove" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odebrat"
+          }
+        }
+      }
+    },
+    "Remove from Cue Vault…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odebrat z Cue Vault…"
+          }
+        }
+      }
+    },
+    "Remove “%@” from Cue Vault?" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odebrat „%@“ z Cue Vault?"
+          }
+        }
+      }
+    },
+    "Repeat New Password" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nové heslo znovu"
+          }
+        }
+      }
+    },
+    "Repeat Password" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heslo znovu"
+          }
+        }
+      }
+    },
+    "Save and Lock" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uložit a zamknout"
+          }
+        }
+      }
+    },
+    "Show Folder" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zobrazit složku"
+          }
+        }
+      }
+    },
+    "Show in Finder" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zobrazit ve Finderu"
+          }
+        }
+      }
+    },
+    "Shown once unlocked" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zobrazí se po odemčení"
+          }
+        }
+      }
+    },
+    "So that no other disk is ever changed, it was left as it is, and the vault does not unlock while it is there. Restarting the Mac removes it." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aby se nikdy nezměnil jiný disk, zůstal, jak je, a dokud tam je, trezor se neodemkne. Odstraní ho restart Macu."
+          }
+        }
+      }
+    },
+    "So that no other disk is ever changed, nothing was done to it, and the vault stays unlocked. Lock it again to retry." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aby se nikdy nezměnil jiný disk, nic se s ním neprovedlo a trezor zůstává odemčený. Zkuste ho zamknout znovu."
+          }
+        }
+      }
+    },
+    "Something is mounted at %@ already." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "V %@ už je něco připojené."
+          }
+        }
+      }
+    },
+    "Source Code" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zdrojový kód"
+          }
+        }
+      }
+    },
+    "Spotlight would index it." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spotlight by ho indexoval."
+          }
+        }
+      }
+    },
+    "Spotlight's state on it was not checked. %@" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stav Spotlightu na něm nešlo ověřit. %@"
+          }
+        }
+      }
+    },
+    "Stop Waiting" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přestat čekat"
+          }
+        }
+      }
+    },
+    "Stops using this vault on this Mac and removes its key. The file stays." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přestane tento trezor na tomto Macu používat a odstraní jeho klíč. Soubor zůstane."
+          }
+        }
+      }
+    },
+    "That name cannot be used for a file." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tento název nejde použít pro soubor."
+          }
+        }
+      }
+    },
+    "That password is wrong. Try again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heslo není správné. Zkuste to znovu."
+          }
+        }
+      }
+    },
+    "The Cue Vault window names the file; move it off the vault's disk or split it, then lock the vault again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor najdete v okně Cue Vault; přesuňte ho z disku trezoru nebo ho rozdělte a pak trezor zamkněte znovu."
+          }
+        }
+      }
+    },
+    "The Cue Vault window names the item; rename it, then lock the vault again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Položku najdete v okně Cue Vault; přejmenujte ji a pak trezor zamkněte znovu."
+          }
+        }
+      }
+    },
+    "The Mac restarted or Cue Vault stopped while the vault was unlocked; changes since that unlock were not saved. The vault file holds the version from before." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac se restartoval nebo se Cue Vault zastavil, zatímco byl trezor odemčený; změny od toho odemčení se neuložily. Soubor trezoru obsahuje předchozí verzi."
+          }
+        }
+      }
+    },
+    "The Mount folder is not empty" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Složka Mount není prázdná"
+          }
+        }
+      }
+    },
+    "The Mount folder the vault's disk opens in is not empty: %@. Move what is in it elsewhere." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Složka Mount, ve které se otevírá disk trezoru, není prázdná: %@. Přesuňte její obsah jinam."
+          }
+        }
+      }
+    },
+    "The disk holds nothing to save. The next start or unlock removes it; restarting the Mac does too." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Na disku není nic k uložení. Odstraní ho příští spuštění nebo odemčení, případně restart Macu."
+          }
+        }
+      }
+    },
+    "The disk is not mounted as asked." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk není připojený tak, jak měl být."
+          }
+        }
+      }
+    },
+    "The disk left by the last run could not be removed." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk, který zůstal z minulého běhu, nešlo odstranit."
+          }
+        }
+      }
+    },
+    "The disk left by the last run holds another vault than the one set up." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk, který zůstal z minulého běhu, obsahuje jiný trezor než ten nastavený."
+          }
+        }
+      }
+    },
+    "The disk of an earlier session is still attached." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk dřívější relace je stále připojený."
+          }
+        }
+      }
+    },
+    "The disk was left alone, as it could not be confirmed as the vault's own: %@" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk zůstal nedotčený, protože ho nešlo ověřit jako vlastní disk trezoru: %@"
+          }
+        }
+      }
+    },
+    "The file “%@” is too large for the vault — a file in it must be smaller than 8 GiB." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor „%@“ je pro trezor příliš velký — každý soubor v něm musí být menší než 8 GiB."
+          }
+        }
+      }
+    },
+    "The folder the vault opens in is not private: %@" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Složka, ve které se trezor otevírá, není soukromá: %@"
+          }
+        }
+      }
+    },
+    "The last session saved the vault, but its disk could not be removed, and it was left read-only. Lock removes it; nothing is lost." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minulá relace trezor uložila, ale jeho disk nešlo odstranit a zůstal jen pro čtení. „Zamknout“ ho odstraní; nic se neztratí."
+          }
+        }
+      }
+    },
+    "The last session's disk could not be confirmed as the vault's own." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk minulé relace nešlo ověřit jako vlastní disk trezoru."
+          }
+        }
+      }
+    },
+    "The last session's disk image could not be deleted." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obraz disku minulé relace nešlo smazat."
+          }
+        }
+      }
+    },
+    "The name “%@” cannot go into the vault." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Název „%@“ nemůže být v trezoru."
+          }
+        }
+      }
+    },
+    "The new vault file could not be written anywhere." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nový soubor trezoru nešlo nikam zapsat."
+          }
+        }
+      }
+    },
+    "The new vault file did not check out after it was written." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nový soubor trezoru po zapsání neprošel kontrolou."
+          }
+        }
+      }
+    },
+    "The new volume could not be read." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nový svazek nejde přečíst."
+          }
+        }
+      }
+    },
+    "The password is changed. Your other devices ask for the new one the next time they unlock the vault. Update where you keep it written down." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heslo je změněné. Vaše další zařízení se na nové zeptají, až budou trezor příště odemykat. Aktualizujte i místo, kde ho máte zapsané."
+          }
+        }
+      }
+    },
+    "The password is wrong." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heslo není správné."
+          }
+        }
+      }
+    },
+    "The password needs at least %lld characters." : {
+      "localizations" : {
+        "cs" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Heslo musí mít aspoň %lld znak."
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Heslo musí mít aspoň %lld znaky."
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Heslo musí mít aspoň %lld znaků."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Heslo musí mít aspoň %lld znaků."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "The password needs at least %lld character."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "The password needs at least %lld characters."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "The path “%@” is too long for the vault." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cesta „%@“ je pro trezor příliš dlouhá."
+          }
+        }
+      }
+    },
+    "The staged file could not be written" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Připravený soubor nejde zapsat"
+          }
+        }
+      }
+    },
+    "The staged file is closed" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Připravený soubor je zavřený"
+          }
+        }
+      }
+    },
+    "The two passwords differ." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hesla se neshodují."
+          }
+        }
+      }
+    },
+    "The unlocked vault holds changes not saved yet. Lock it first; then try again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odemčený trezor obsahuje zatím neuložené změny. Nejdřív ho zamkněte a pak to zkuste znovu."
+          }
+        }
+      }
+    },
+    "The vault cannot be saved" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor nejde uložit"
+          }
+        }
+      }
+    },
+    "The vault file changed after you unlocked it, so your changes went into a copy beside it." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru se po odemčení změnil, a proto se vaše změny uložily do kopie vedle něj."
+          }
+        }
+      }
+    },
+    "The vault file changed on disk, so it was not overwritten. If the vault is unlocked, lock it first; then try again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru se na disku změnil, a proto nebyl přepsán. Pokud je trezor odemčený, nejdřív ho zamkněte a pak to zkuste znovu."
+          }
+        }
+      }
+    },
+    "The vault file could not be read. If it is in Google Drive, make it available offline." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru nejde přečíst. Pokud je na Disku Google, zpřístupněte ho offline."
+          }
+        }
+      }
+    },
+    "The vault file could not be read: %@" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru nejde přečíst: %@"
+          }
+        }
+      }
+    },
+    "The vault file could not be written, so they were saved as %@ in %@." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru nešlo zapsat, a proto se uložily jako %1$@ do %2$@."
+          }
+        }
+      }
+    },
+    "The vault file could not be written: %@" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru nejde zapsat: %@"
+          }
+        }
+      }
+    },
+    "The vault file is damaged." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru je poškozený."
+          }
+        }
+      }
+    },
+    "The vault file is gone" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru zmizel"
+          }
+        }
+      }
+    },
+    "The vault file is not found" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru nebyl nalezen"
+          }
+        }
+      }
+    },
+    "The vault file is not found." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru nebyl nalezen."
+          }
+        }
+      }
+    },
+    "The vault file is not found; locate it in the Cue Vault window." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru nebyl nalezen; najděte ho v okně Cue Vault."
+          }
+        }
+      }
+    },
+    "The vault file was moved onto the vault's own disk or into the folder that disk opens in, where it cannot stay. Move it elsewhere, then locate it." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru byl přesunut na vlastní disk trezoru nebo do složky, ve které se ten disk otevírá, a tam zůstat nemůže. Přesuňte ho jinam a pak ho najděte."
+          }
+        }
+      }
+    },
+    "The vault file's place is not available" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Místo se souborem trezoru není dostupné"
+          }
+        }
+      }
+    },
+    "The vault is locked without saving: what changed in it since it was unlocked in the last session is lost, and files other apps have open from it are closed. The vault file keeps the version from before." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor se zamkne bez uložení: co se v něm od odemčení v minulé relaci změnilo, se ztratí a soubory z něj otevřené v jiných aplikacích se zavřou. Soubor trezoru si ponechá předchozí verzi."
+          }
+        }
+      }
+    },
+    "The vault is still unlocked" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor je stále odemčený"
+          }
+        }
+      }
+    },
+    "The vault is still unlocked from the last session. Save and Lock writes its changes into the vault file and locks it; Discard Changes locks it without them, and the vault file keeps the version from before." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor je stále odemčený z minulé relace. „Uložit a zamknout“ zapíše jeho změny do souboru trezoru a zamkne ho; „Zahodit změny“ ho zamkne bez nich a soubor trezoru si ponechá předchozí verzi."
+          }
+        }
+      }
+    },
+    "The vault keeps only files and folders. The Cue Vault window names the item; remove it, then lock again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor uchovává jen soubory a složky. Položku najdete v okně Cue Vault; odstraňte ji a pak zamkněte znovu."
+          }
+        }
+      }
+    },
+    "The vault stays unlocked from the last session, with its changes. Discard them again to retry, or save and lock it." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor zůstává odemčený z minulé relace i se svými změnami. Zahoďte je znovu, nebo ho uložte a zamkněte."
+          }
+        }
+      }
+    },
+    "The vault stays unlocked; lock it again to retry." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor zůstává odemčený; zkuste ho zamknout znovu."
+          }
+        }
+      }
+    },
+    "The vault takes such names for files macOS makes for itself. The Cue Vault window names the item; rename or remove it, then lock again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor takové názvy považuje za soubory, které si vytváří macOS. Položku najdete v okně Cue Vault; přejmenujte ji nebo odstraňte a pak zamkněte znovu."
+          }
+        }
+      }
+    },
+    "The vault was not unlocked: the Mount folder inside Cue Vault's Session folder, where the vault's disk opens, is not empty, and the disk would hide what is in it. Show Folder opens it; move what is in it elsewhere, then unlock again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor se neodemkl: složka Mount ve složce Session aplikace Cue Vault, kde se otevírá disk trezoru, není prázdná a disk by její obsah zakryl. „Zobrazit složku“ ji otevře; přesuňte její obsah jinam a pak odemkněte znovu."
+          }
+        }
+      }
+    },
+    "The vault was not unlocked: this Mac reports Spotlight indexing on for its disk, so nothing was put on it." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor se neodemkl: tento Mac hlásí pro jeho disk zapnuté indexování Spotlightem, a proto se na něj nic neuložilo."
+          }
+        }
+      }
+    },
+    "The vault was saved, its disk left attached" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor je uložený, jeho disk zůstal připojený"
+          }
+        }
+      }
+    },
+    "The vault's content is larger than the vault format holds." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obsah trezoru je větší, než formát trezoru pojme."
+          }
+        }
+      }
+    },
+    "The vault's disk could not be made read-only for saving." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk trezoru nešlo pro uložení přepnout jen pro čtení."
+          }
+        }
+      }
+    },
+    "The vault's disk could not be set up: %@" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk trezoru nešlo připravit: %@"
+          }
+        }
+      }
+    },
+    "The vault's disk image was removed and could not be attached again, so the changes not yet saved are lost." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obraz disku trezoru byl odstraněn a nešlo ho znovu připojit, takže zatím neuložené změny se ztratily."
+          }
+        }
+      }
+    },
+    "The vault's disk is available again, so nothing was thrown away. Lock the vault to save it." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk trezoru je znovu k dispozici, a proto se nic nezahodilo. Zamkněte trezor, abyste ho uložili."
+          }
+        }
+      }
+    },
+    "The vault's disk is not available" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk trezoru není k dispozici"
+          }
+        }
+      }
+    },
+    "The vault's disk is not mounted where it should be." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk trezoru není připojený tam, kde má být."
+          }
+        }
+      }
+    },
+    "The vault's disk was left attached" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk trezoru zůstal připojený"
+          }
+        }
+      }
+    },
+    "The vault's files could not be put on its disk. %@" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubory trezoru nešlo umístit na jeho disk. %@"
+          }
+        }
+      }
+    },
+    "The vault's folder could not be opened" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Složku trezoru nejde otevřít"
+          }
+        }
+      }
+    },
+    "The vault's key could not be read from the keychain. Enter the master password of “%@”." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klíč trezoru nejde přečíst z klíčenky. Zadejte heslo trezoru „%@“."
+          }
+        }
+      }
+    },
+    "The vault's password was changed on another device. Enter the new master password of “%@”." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heslo trezoru se změnilo na jiném zařízení. Zadejte nové heslo trezoru „%@“."
+          }
+        }
+      }
+    },
+    "There is not enough free space on this Mac to unlock the vault. Free some space, then try again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Na tomto Macu není dost volného místa na odemčení trezoru. Uvolněte místo a zkuste to znovu."
+          }
+        }
+      }
+    },
+    "There is not enough free space on this Mac to write the vault file." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Na tomto Macu není dost volného místa na zapsání souboru trezoru."
+          }
+        }
+      }
+    },
+    "They were saved as %@ in %@. Locate the vault file in the Cue Vault window." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uložily se jako %1$@ do %2$@. Najděte soubor trezoru v okně Cue Vault."
+          }
+        }
+      }
+    },
+    "This Mac does not have the key of “%@” yet. Enter its master password once; Touch ID or this Mac's password unlocks it from then on." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tento Mac zatím nemá klíč trezoru „%@“. Jednou zadejte jeho heslo; od té doby ho odemkne Touch ID nebo heslo tohoto Macu."
+          }
+        }
+      }
+    },
+    "This Mac reports Spotlight indexing on for the vault's disk, so nothing was put on it." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tento Mac hlásí pro disk trezoru zapnuté indexování Spotlightem, a proto se na něj nic neuložilo."
+          }
+        }
+      }
+    },
+    "This file holds another vault than “%@”. Your current vault is locked first; its file stays where it is, and opening it again switches back." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tento soubor obsahuje jiný trezor než „%@“. Váš současný trezor se nejdřív zamkne; jeho soubor zůstane, kde je, a když ho znovu otevřete, přepnete zpět."
+          }
+        }
+      }
+    },
+    "This file is another vault." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tento soubor je jiný trezor."
+          }
+        }
+      }
+    },
+    "This file is not a vault." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tento soubor není trezor."
+          }
+        }
+      }
+    },
+    "This vault was made by a newer version of the app." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tento trezor vytvořila novější verze aplikace."
+          }
+        }
+      }
+    },
+    "To recover without the apps" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obnova bez aplikací"
+          }
+        }
+      }
+    },
+    "Unlock" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odemknout"
+          }
+        }
+      }
+    },
+    "Unlock Vault" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odemknout trezor"
+          }
+        }
+      }
+    },
+    "Unlock Your Vault" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odemknout váš trezor"
+          }
+        }
+      }
+    },
+    "Unlocked" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odemčený"
+          }
+        }
+      }
+    },
+    "Unlocked from the last session" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odemčený z minulé relace"
+          }
+        }
+      }
+    },
+    "Unlocked, its disk not available" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odemčený, jeho disk není k dispozici"
+          }
+        }
+      }
+    },
+    "Unlocked, the vault is a disk named Vault in Finder: an encrypted disk image whose key lives only in Cue Vault's memory, in a folder no other account on this Mac can open. Locking it, ejecting it in Finder, locking the screen, switching to another user or sleep writes its changes back to the file. Save and close the documents you opened from it before you lock it or leave the Mac. In Google Drive, make the vault file available offline." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odemčený trezor je ve Finderu disk s názvem Trezor: šifrovaný obraz disku, jehož klíč je jen v paměti Cue Vault, ve složce, kterou žádný jiný účet na tomto Macu neotevře. Jeho zamčení, vysunutí ve Finderu, zamčení obrazovky, přepnutí na jiného uživatele nebo spánek zapíše změny zpět do souboru. Dokumenty, které jste z něj otevřeli, uložte a zavřete dřív, než ho zamknete nebo od Macu odejdete. Na Disku Google soubor trezoru zpřístupněte offline."
+          }
+        }
+      }
+    },
+    "Unlocking…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odemykám…"
+          }
+        }
+      }
+    },
+    "Until then its disk is hidden from Finder, as ejecting it there would lose what is unsaved: its key went with the last session." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do té doby je jeho disk ve Finderu skrytý, protože jeho vysunutím by se ztratilo vše neuložené: jeho klíč zanikl s minulou relací."
+          }
+        }
+      }
+    },
+    "Updating…" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktualizuji…"
+          }
+        }
+      }
+    },
+    "Use This File Instead" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Použít tento soubor"
+          }
+        }
+      }
+    },
+    "Use This Vault" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Použít tento trezor"
+          }
+        }
+      }
+    },
+    "Use a long passphrase: if your cloud account is taken over, the vault file can be attacked offline, and only the password protects it." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Použijte dlouhou heslovou frázi: kdyby někdo ovládl váš cloudový účet, může soubor trezoru napadnout offline a chrání ho jen heslo."
+          }
+        }
+      }
+    },
+    "Use “%@” as your vault instead?" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Použít místo toho „%@“ jako váš trezor?"
+          }
+        }
+      }
+    },
+    "Vault" : {
+      "comment" : "The name of the vault's disk and of its link in the home folder.",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor"
+          }
+        }
+      }
+    },
+    "Vault File" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru"
+          }
+        }
+      }
+    },
+    "Vault ID" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID trezoru"
+          }
+        }
+      }
+    },
+    "Vault Password" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heslo trezoru"
+          }
+        }
+      }
+    },
+    "Vault Recovery Sheet" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Záchranný list trezoru"
+          }
+        }
+      }
+    },
+    "Vault changed elsewhere" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor se změnil jinde"
+          }
+        }
+      }
+    },
+    "Vault closed without saving" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor zavřen bez uložení"
+          }
+        }
+      }
+    },
+    "Vault file" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru"
+          }
+        }
+      }
+    },
+    "Vault file not found" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru nenalezen"
+          }
+        }
+      }
+    },
+    "Vault file not written" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soubor trezoru nezapsán"
+          }
+        }
+      }
+    },
+    "Vault is read-only" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor je jen pro čtení"
+          }
+        }
+      }
+    },
+    "Vault is still waiting for macOS" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor stále čeká na macOS"
+          }
+        }
+      }
+    },
+    "Vault is waiting for macOS" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor čeká na macOS"
+          }
+        }
+      }
+    },
+    "Vault not saved" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor neuložen"
+          }
+        }
+      }
+    },
+    "Vault not unlocked" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor neodemčen"
+          }
+        }
+      }
+    },
+    "Vault saved, disk left" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor uložen, disk zůstal připojený"
+          }
+        }
+      }
+    },
+    "Vault still unlocked" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trezor stále odemčený"
+          }
+        }
+      }
+    },
+    "Vault's disk left alone" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk trezoru ponechán beze změny"
+          }
+        }
+      }
+    },
+    "Version %@" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verze %@"
+          }
+        }
+      }
+    },
+    "When the screen locks, the Mac sleeps or you switch to another user, the vault locks even while apps hold its files open. Changes not saved in those apps are lost." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Když se zamkne obrazovka, Mac přejde do spánku nebo se přepnete na jiného uživatele, trezor se zamkne, i když mají aplikace jeho soubory otevřené. Změny neuložené v těch aplikacích se ztratí."
+          }
+        }
+      }
+    },
+    "Where the vault is and how to open it without the apps, ready to print." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kde trezor je a jak ho otevřít bez aplikací, připravené k tisku."
+          }
+        }
+      }
+    },
+    "Write down where your master password is kept — never the password itself on this sheet. Without it the vault cannot be opened by anyone.\n\nKept at: ______________________________________" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poznamenejte si, kde máte uložené heslo trezoru — nikdy ne samotné heslo na tento list. Bez něj trezor nikdo neotevře.\n\nUloženo: ______________________________________"
+          }
+        }
+      }
+    },
+    "You stopped the disk tool it was waiting for." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zastavili jste diskový nástroj, na který čekal."
+          }
+        }
+      }
+    },
+    "Your changes are in %@." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vaše změny jsou v souboru %@."
+          }
+        }
+      }
+    },
+    "Your changes are in Cue Vault's Unsaved folder." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vaše změny jsou ve složce Unsaved aplikace Cue Vault."
+          }
+        }
+      }
+    },
+    "Your changes are written. So that no other disk is ever changed, the disk was not touched; the vault stays unlocked. Lock it again to retry." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vaše změny jsou zapsané. Aby se nikdy nezměnil jiný disk, disk zůstal nedotčený a trezor je dál odemčený. Zkuste ho zamknout znovu."
+          }
+        }
+      }
+    },
+    "Your changes are written. The vault stays unlocked on its disk, read-only now; lock it again to remove the disk." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vaše změny jsou zapsané. Trezor zůstává odemčený na svém disku, teď jen pro čtení; dalším zamčením disk odstraníte."
+          }
+        }
+      }
+    },
+    "Your vault is kept in %@." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Váš trezor je uložený v %@."
+          }
+        }
+      }
+    },
+    "another volume came back" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "vrátil se jiný svazek"
+          }
+        }
+      }
+    },
+    "checking the vault's disk" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "při kontrole disku trezoru"
+          }
+        }
+      }
+    },
+    "diskutil does not describe the volume" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "diskutil svazek nepopisuje"
+          }
+        }
+      }
+    },
+    "locking the vault" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "při zamykání trezoru"
+          }
+        }
+      }
+    },
+    "not a name for the session's volume" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nejde o název pro svazek relace"
+          }
+        }
+      }
+    },
+    "not a session image" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nejde o obraz relace"
+          }
+        }
+      }
+    },
+    "not a volume or a disk" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nejde o svazek ani disk"
+          }
+        }
+      }
+    },
+    "something is already where the session's image would go" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tam, kam by měl jít obraz relace, už něco je"
+          }
+        }
+      }
+    },
+    "the attached devices are not the session image's" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "připojená zařízení nepatří obrazu relace"
+          }
+        }
+      }
+    },
+    "the folder is not the root of the session's volume" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "složka není kořenem svazku relace"
+          }
+        }
+      }
+    },
+    "the list of attached disk images could not be read" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "seznam připojených obrazů disků nejde přečíst"
+          }
+        }
+      }
+    },
+    "the mount point is malformed" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "přípojný bod má chybný tvar"
+          }
+        }
+      }
+    },
+    "the passphrase does not go with the command" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "heslová fráze k příkazu nepatří"
+          }
+        }
+      }
+    },
+    "the recorded volume UUID is malformed" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "zaznamenané UUID svazku má chybný tvar"
+          }
+        }
+      }
+    },
+    "the session folder is not private" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "složka relace není soukromá"
+          }
+        }
+      }
+    },
+    "the session's image is attached %lld times" : {
+      "localizations" : {
+        "cs" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "obraz relace je připojený %lldkrát"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "obraz relace je připojený %lldkrát"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "obraz relace je připojený %lldkrát"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "obraz relace je připojený %lldkrát"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "the session's image is attached %lld time"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "the session's image is attached %lld times"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "the session's image is attached already" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "obraz relace už je připojený"
+          }
+        }
+      }
+    },
+    "the session's image is not a file of yours in the session folder" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "obraz relace není váš soubor ve složce relace"
+          }
+        }
+      }
+    },
+    "the session's image is not attached" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "obraz relace není připojený"
+          }
+        }
+      }
+    },
+    "the session's image was attached by another user" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "obraz relace připojil jiný uživatel"
+          }
+        }
+      }
+    },
+    "the session's mount point is not ready" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "přípojný bod relace není připravený"
+          }
+        }
+      }
+    },
+    "the volume has another UUID" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "svazek má jiné UUID"
+          }
+        }
+      }
+    },
+    "the volume is mounted already" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "svazek už je připojený"
+          }
+        }
+      }
+    },
+    "the volume is not APFS" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "svazek není APFS"
+          }
+        }
+      }
+    },
+    "the volume is not mounted" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "svazek není připojený"
+          }
+        }
+      }
+    },
+    "the volume is not mounted there" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "svazek tam není připojený"
+          }
+        }
+      }
+    },
+    "the volume is not on a disk image" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "svazek není na obrazu disku"
+          }
+        }
+      }
+    },
+    "the volume is not on the session's image" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "svazek není na obrazu relace"
+          }
+        }
+      }
+    },
+    "the volume's device is malformed" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "zařízení svazku má chybný tvar"
+          }
+        }
+      }
+    },
+    "unknown" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "neznámé"
+          }
+        }
+      }
+    },
+    "unlock your vault" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "odemknout váš trezor"
+          }
+        }
+      }
+    },
+    "unlocking the vault" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "při odemykání trezoru"
+          }
+        }
+      }
+    },
+    "working on the vault" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "při práci s trezorem"
+          }
+        }
+      }
+    },
+    "“%@” is a copy of your vault" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ je kopie vašeho trezoru"
+          }
+        }
+      }
+    },
+    "“%@” is a link, an alias or another item that is neither a file nor a folder." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ je odkaz, alias nebo jiná položka, která není soubor ani složka."
+          }
+        }
+      }
+    },
+    "“%@” is kept in %@, which is missing or empty on this Mac right now, as happens while a disk is not connected or the app that provides the folder is not running. Connect it or start it, and Cue Vault finds the vault again." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%1$@“ je uložený v %2$@ a to místo teď na tomto Macu chybí nebo je prázdné, jak se stává, když disk není připojený nebo neběží aplikace, která složku poskytuje. Připojte disk nebo aplikaci spusťte; Cue Vault pak trezor zase najde."
+          }
+        }
+      }
+    },
+    "“%@” is no longer in %@. If you moved or renamed it, locate it. If it was deleted, restore it from the trash or the version history in Google Drive; if you no longer need the vault, remove it from Cue Vault." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%1$@“ už není v %2$@. Pokud jste ho přesunuli nebo přejmenovali, najděte ho. Pokud byl smazán, obnovte ho z koše nebo z historie verzí na Disku Google; pokud trezor už nepotřebujete, odeberte ho z Cue Vault."
+          }
+        }
+      }
+    },
+    "“%@” is no longer in %@. If you moved or renamed it, locate it. If it was deleted, restore it from the trash; if you no longer need the vault, remove it from Cue Vault." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%1$@“ už není v %2$@. Pokud jste ho přesunuli nebo přejmenovali, najděte ho. Pokud byl smazán, obnovte ho z koše; pokud trezor už nepotřebujete, odeberte ho z Cue Vault."
+          }
+        }
+      }
+    },
+    "“%@” starts with “._” but is not one of the files macOS makes for itself." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ začíná „._“, ale není to žádný ze souborů, které si vytváří macOS."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

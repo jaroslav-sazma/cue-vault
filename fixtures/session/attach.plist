@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>system-entities</key>
+	<array>
+		<dict>
+			<key>content-hint</key>
+			<string>GUID_partition_scheme</string>
+			<key>dev-entry</key>
+			<string>disk8</string>
+			<key>size</key>
+			<integer>1073741824</integer>
+		</dict>
+		<dict>
+			<key>content-hint</key>
+			<string>Apple_APFS</string>
+			<key>dev-entry</key>
+			<string>disk8s1</string>
+			<key>size</key>
+			<integer>1073700864</integer>
+		</dict>
+		<dict>
+			<key>content-hint</key>
+			<string>Apple_APFS_Container</string>
+			<key>dev-entry</key>
+			<string>disk9</string>
+			<key>size</key>
+			<integer>1073700864</integer>
+		</dict>
+		<dict>
+			<key>content-hint</key>
+			<string>Apple_APFS_Volume</string>
+			<key>dev-entry</key>
+			<string>disk9s1</string>
+			<key>filesystem-name</key>
+			<string>APFS</string>
+			<key>filesystem-type</key>
+			<string>apfs</string>
+			<key>mount-point</key>
+			<string>/Users/user/Library/Application Support/Cue Vault/Session/Mount</string>
+			<key>size</key>
+			<integer>1073700864</integer>
+			<key>volume-name</key>
+			<string>Vault</string>
+		</dict>
+	</array>
+</dict>
+</plist>
