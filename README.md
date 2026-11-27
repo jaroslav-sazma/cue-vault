@@ -131,9 +131,10 @@ name and its state — **Locked**, **Unlocking…**, **Unlocked**, **Locking…*
 **Vault file not found**, and after trouble **Unlocked from the last session** or **Unlocked, its
 disk not available** — with **Unlock** or **Lock** beside it, and **Show in Finder** while it is
 unlocked, dimmed while Finder cannot show its disk. Below them are the folder the file is in, with
-**Locate Vault…** when the file is not found, and **Last Written**, when the vault was last written.
-The last notice the vault gave stays in the window, with the file it is about where a notification
-may not name it, until you click **Dismiss** or Cue Vault quits.
+**Locate Vault…** when the file is not found — and, while the vault is locked, **Remove from Cue
+Vault…**, which forgets it as **Forget This Vault…** does — and **Last Written**, when the vault was
+last written. The last notice the vault gave stays in the window, with the file it is about where a
+notification may not name it, until you click **Dismiss** or Cue Vault quits.
 
 **Settings…** in the **Cue Vault** menu (⌘,) holds what you need less often: **Open in Finder After
 Unlocking**, **Lock Even When Files Are Open**, **Change Location…**, **Change Password…**,
@@ -353,21 +354,22 @@ File Instead**.
 **Moved or gone.** Cue Vault follows the file when you move or rename it, and looks for it whenever
 it starts and whenever you switch to it — only where the file was, without downloading anything. If
 the file is gone — deleted in Google Drive, say, or moved to the trash — the window shows **Vault
-file not found** with **Locate Vault…**, and **The vault file is gone** asks once what to do,
-pointing to the trash and, for a file kept in Google Drive, to its version history: **Locate
-Vault…** lets you pick it, **Remove from Cue Vault…** makes Cue Vault forget the vault after one
-more question, as **Forget This Vault…** does, and **Not Now** leaves it as it is. It asks again
-only once the file was found in between, never on top of another alert, and not while the vault is
-unlocked, whose lock puts your changes into an emergency copy (see below); it asks after the lock
-instead. Unlocking a vault whose file is not found offers **Locate Vault…** as well. A vault file
-moved into Cue Vault's session folder counts as not found too, and the message says where it went:
-move it out of there, then locate it.
+file not found** with **Locate Vault…** and **Remove from Cue Vault…**, and **The vault file is
+gone** asks once what to do, pointing to the trash and, for a file kept in Google Drive, to its
+version history: **Locate Vault…** lets you pick it, **Remove from Cue Vault…** makes Cue Vault
+forget the vault after one more question, as **Forget This Vault…** does, and **Not Now** leaves it
+as it is. It asks again only once the file was found in between, never on top of another alert, and
+not while the vault is unlocked, whose lock puts your changes into an emergency copy (see below); it
+asks after the lock instead. Unlocking a vault whose file is not found offers **Locate Vault…** as
+well. A vault file moved into Cue Vault's session folder counts as not found too, and the message
+says where it went: move it out of there, then locate it.
 
 **Out of reach.** If the folder that held the file is missing, empty or unreadable itself — Google
 Drive's folder while Google Drive for desktop is signed out, or a disk that is not connected — the
 file is only out of reach, and Cue Vault says so instead: **Google Drive's folder is not available**
 asks whether Google Drive is running, or **The vault file's place is not available** names the
-folder, and both offer only **Locate Vault…** and **Not Now**.
+folder, and both offer only **Locate Vault…** and **Not Now**. A vault you no longer want, say once
+you have left Google Drive, goes with **Remove from Cue Vault…** in the window.
 
 **Another copy.** **Change Location…** in **Settings…**, offered while the vault is locked, switches
 to another copy of the same vault — after a move to another Google account, say — once Touch ID or

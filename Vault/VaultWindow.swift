@@ -84,8 +84,13 @@ private struct VaultOverview: View {
                 }
                 if status.fileMissing {
                     LabeledContent {
-                        Button("Locate Vault…") {
-                            Task { await VaultFileFlow.changeLocation(vault, title: String(localized: "Find your vault file.")) }
+                        HStack {
+                            if !status.hasSession {
+                                Button("Remove from Cue Vault…") { Task { await VaultFileFlow.remove(vault) } }
+                            }
+                            Button("Locate Vault…") {
+                                Task { await VaultFileFlow.changeLocation(vault, title: String(localized: "Find your vault file.")) }
+                            }
                         }
                         .disabled(vault.isBusy)
                     } label: {

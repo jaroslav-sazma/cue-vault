@@ -334,7 +334,7 @@ enum VaultFileFlow {
             case .alertFirstButtonReturn:
                 await changeLocation(vault, title: String(localized: "Find your vault file."))
             case .alertSecondButtonReturn where found == .gone:
-                await remove(name, vault: vault)
+                await remove(vault)
             default:
                 break
             }
@@ -342,14 +342,17 @@ enum VaultFileFlow {
     }
 
     // Forget This Vault… under another name: the key and the settings go, nothing else.
-    private static func remove(_ name: String, vault: VaultController) async {
-        let alert = NSAlert()
-        alert.messageText = String(localized: "Remove “\(name)” from Cue Vault?")
-        alert.informativeText = String(localized: "Cue Vault stops using this vault and removes its key from this Mac. Nothing else is deleted. Should the file turn up again, open it with Open Existing Vault… in the Cue Vault window.")
-        alert.addButton(withTitle: String(localized: "Remove")).hasDestructiveAction = true
-        alert.addButton(withTitle: String(localized: "Cancel"))
-        guard show(alert) == .alertFirstButtonReturn else { return }
-        if case .failure(let failure) = await vault.forget() { await report(failure, vault: vault) }
+    static func remove(_ vault: VaultController) async {
+        await vault.during {
+            let name = vault.status.fileName ?? ""
+            let alert = NSAlert()
+            alert.messageText = String(localized: "Remove “\(name)” from Cue Vault?")
+            alert.informativeText = String(localized: "Cue Vault stops using this vault and removes its key from this Mac. Nothing else is deleted. Should the file turn up again, open it with Open Existing Vault… in the Cue Vault window.")
+            alert.addButton(withTitle: String(localized: "Remove")).hasDestructiveAction = true
+            alert.addButton(withTitle: String(localized: "Cancel"))
+            guard show(alert) == .alertFirstButtonReturn else { return }
+            if case .failure(let failure) = await vault.forget() { await report(failure, vault: vault) }
+        }
     }
 
     private enum CopyChoice {
