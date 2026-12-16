@@ -4,7 +4,7 @@ What Cue: Vault & View (for Google Drive) stores on the Mac, how it is signed, h
 vault and changes only its own disk, and the risks that remain. The vault's file format — the key
 derivation, the key wrapping, the segment encryption and the archive profile — is specified in the
 launcher repository's [`docs/vault-format.md`][vault-format]; this file does not repeat it. The
-launcher's [`docs/security-audit.md`][audit] reviews the phone's side, which opens the same file
+launcher's [`docs/security.md`][review] reviews the phone's side, which opens the same file
 read-only.
 
 ## What the Mac stores
@@ -511,5 +511,5 @@ and no observer is registered.
   certificate and profile last a year and are renewed only with an active membership, and once the
   profile expires it does not launch until it is rebuilt.
 
-[audit]: https://github.com/jaroslav-sazma/cue-launcher/blob/main/docs/security-audit.md
+[review]: https://github.com/jaroslav-sazma/cue-launcher/blob/main/docs/security.md#the-vault
 [vault-format]: https://github.com/jaroslav-sazma/cue-launcher/blob/main/docs/vault-format.md

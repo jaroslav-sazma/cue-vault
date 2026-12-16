@@ -44,7 +44,7 @@ Where to read more:
   own disk and the risks that remain — is in this repository's
   [`docs/security.md`](docs/security.md);
 - the phone's side, which opens the same file read-only, is reviewed in the launcher's
-  [`docs/security-audit.md`][audit].
+  [`docs/security.md`][review].
 
 [vault-format]: https://github.com/jaroslav-sazma/cue-launcher/blob/main/docs/vault-format.md
-[audit]: https://github.com/jaroslav-sazma/cue-launcher/blob/main/docs/security-audit.md
+[review]: https://github.com/jaroslav-sazma/cue-launcher/blob/main/docs/security.md#the-vault
